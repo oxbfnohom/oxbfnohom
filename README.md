@@ -11,7 +11,7 @@ I build agent systems that keep running after I close the laptop: a personal fle
 ## Live
 
 <!-- ACTIVITY:BEGIN -->
-**4** public repositories · **23** stars · **3** followers
+**4** public repositories · **24** stars · **3** followers
 
 Last push: **[malware-hunt-and-removal](https://github.com/oxbfnohom/malware-hunt-and-removal)** · 9 days ago · `PowerShell`
 <!-- ACTIVITY:END -->
@@ -36,7 +36,7 @@ Everything else that is public.
 <!-- REPOS:BEGIN -->
 | Repository | What it is | Stack |
 | --- | --- | --- |
-| <img src="assets/sigil-radar.svg" width="28" align="absmiddle" alt=""> **[malware-hunt-and-removal](https://github.com/oxbfnohom/malware-hunt-and-removal)**<br><sub>1 star</sub> | Windows malware hunt & removal: hunt RAT/RMM persistence, find the C2, remove it permanently, verify clean, and attribute the attacker. Agent skill + read-only PowerShell sweep + dry-run removal. | `PowerShell` |
+| <img src="assets/sigil-radar.svg" width="28" align="absmiddle" alt=""> **[malware-hunt-and-removal](https://github.com/oxbfnohom/malware-hunt-and-removal)**<br><sub>2 stars</sub> | Windows malware hunt & removal: hunt RAT/RMM persistence, find the C2, remove it permanently, verify clean, and attribute the attacker. Agent skill + read-only PowerShell sweep + dry-run removal. | `PowerShell` |
 | <img src="assets/sigil-mask.svg" width="28" align="absmiddle" alt=""> **[vetted-skills](https://github.com/oxbfnohom/vetted-skills)**<br><sub>1 star</sub> | Search agent skills, scan them for security findings, and install a reviewed copy with a provenance record. | `Python` |
 <!-- REPOS:END -->
 
